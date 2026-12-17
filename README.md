@@ -326,3 +326,27 @@ The integration layer supports:
 For setup, architecture, API operations, and verification
 instructions, see the
 [GitHub Integration Guide](docs/github-integration.md).
+
+## Background Worker
+
+PRGuard uses Celery and Redis to process GitHub Pull Request webhook events asynchronously.
+
+### Start Redis and Worker
+
+```bash
+docker compose up -d --build redis worker
+```
+
+### View Worker Logs
+
+```bash
+docker compose logs -f worker
+```
+
+### Stop Worker
+
+```bash
+docker compose stop worker
+```
+
+See [Background Processing Documentation](docs/background-processing.md) for architecture and processing details.
