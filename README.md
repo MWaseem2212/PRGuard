@@ -305,3 +305,24 @@ This project is currently under active development. License details will be adde
 ---
 
 **Built with Python, FastAPI, LangGraph, and MCP.**
+
+
+## GitHub Integration
+
+PRGuard integrates with GitHub through GitHub App authentication
+and the GitHub REST API.
+
+The integration layer supports:
+
+- Secure installation token authentication
+- Async GitHub API requests
+- Pull Request metadata retrieval
+- Changed files and diff retrieval
+- Commit information retrieval
+- Link-header-based pagination
+- Transient error retries
+- Rate-limit metadata handling
+
+For setup, architecture, API operations, and verification
+instructions, see the
+[GitHub Integration Guide](docs/github-integration.md).
