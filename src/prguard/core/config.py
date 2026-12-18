@@ -1,3 +1,4 @@
+
 from functools import lru_cache
 from typing import Literal
 
@@ -22,6 +23,12 @@ class Settings(BaseSettings):
     github_api_version: str = "2026-03-10"
 
     redis_url: str = "redis://localhost:6379/0"
+
+    # AI Provider Configuration
+    groq_api_key: SecretStr | None = None
+    groq_model: str = "openai/gpt-oss-20b"
+    ai_model_temperature: float = 0.1
+    ai_model_timeout: int = 60
 
     model_config = SettingsConfigDict(
         env_file=".env",
